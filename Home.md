@@ -1,4 +1,4 @@
-![occlusion](https://user-images.githubusercontent.com/39720325/107124601-7abd9900-686a-11eb-88a5-901ab3e8ca86.jpg)
+![occlusion](https://user-images.githubusercontent.com/39720325/107124728-43032100-686b-11eb-81cc-4b7789c5bf5d.png)
 
 Welcome to the ImmersedDemo wiki!
 
